@@ -1,0 +1,23 @@
+body {
+    overflow: hidden;
+}
+
+.man {
+    width: 256px;
+    height: 280px;
+    margin-left: -256px;
+    background: url(../img/sprite.png);
+    animation: step 0.6s steps(4) infinite, run 6s linear infinite;
+}
+
+@keyframes step {
+    to {
+        background-position: -1024px 0;
+    }
+}
+
+@keyframes run {
+    to {
+        margin-left: 100%;
+    }
+}
